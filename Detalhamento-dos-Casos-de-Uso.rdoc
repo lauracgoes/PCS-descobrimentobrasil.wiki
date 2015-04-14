@@ -1,31 +1,36 @@
 = Detalhamento de Casos de Uso
 
-((*1. Introdução*))
-
+== 1. Introdução
 Este documento apresenta o detalhamento dos Casos de Uso da aplicação “Descobrimento do Brasil”. 
 
-((*2. Casos de Uso*))
+== 2. Casos de Uso
 
-((*C1. Participar do Desafio*))
+=== |C1. Participar do Desafio|
 Este caso de uso permite que um aluno participe da rodada, identificando no mapa do Brasil as regiões, siglas e capitais correspondentes a um Estado.
 
-((*Pré-condições: *))
+=== Pré-condições: 
 Disponibilizar um campo texto de identificação do aluno, e os mapas com botões nos itens questionados e em suas alternativas correspondentes, para que o aluno possa combiná-los.
 
-((*Fluxo Normal:*))
+=== Fluxo Normal:
 1.	Este caso se inicia quando o aluno decide iniciar o desafio, se identificando e entrando na partida.
+
 2.	Sistema apresenta um mapa, com um botão em cada área (de acordo com a fase que o aluno se encontra) e botões com as alternativas.
+
 3.	Aluno escolhe uma combinação de botões (D1).
+
 4.	Sistema contabiliza a pontuação de acordo com o número de tentativas do aluno em cada combinação (R2).
+
 5.	Passos 2 a 4 são repetidos até a última fase do desafio.
+
 6.	Sistema registra o fim da rodada e a pontuação obtida, e o caso se encerra (D2).
 
-((*Fluxo Alternativo:*))
+=== Fluxo Alternativo:
 1.	Durante a realização do desafio, o aluno cancela a partida.
+
 2.	O Sistema encerra o desafio e não contabiliza pontuações, e nem gera relatório.
 
 
-((*Regras:*))
+=== Regras:
 R1 –  Validação de combinações de botões
 Em caso de acerto de tentativa, os botões da combinação feita ficam inativos. Em caso de erro, ficam disponíveis para novas tentativas.
 
@@ -39,7 +44,7 @@ De acordo com a R2, o total de pontos obtidos será o somatório da pontuação 
 R4 – Máximo de Pontos
 O máximo de pontos é contabilizado pelo somatório da pontuação máxima de todas as combinações corretas possíveis.
 
-((*Dicionário de Dados:*))
+=== Dicionário de Dados:
 D1. Combinação de Botões
 A combinação de botões na aplicação “Descobrimento do Brasil” é dada por um botão no mapa combinado com um botão da lista de alternativas. Se o aluno tentar combinar dois botões do mapa ou dois botões da lista de alternativas, por exemplo, o sistema não entenderá como combinação. 
 
@@ -48,19 +53,21 @@ A cada combinação que o aluno fizer, só serão contabillizadas na Pontuação
 
 
 
-((*C2. Visualizar Feedback do Aluno*))
+=== |C2. Visualizar Feedback do Aluno|
 Este caso de uso permite que um Responsável (professor ou parente) visualize o desempenho do aluno após participar do desafio.
 
-((*Pré-condições: *))
+=== Pré-condições: 
 Existir desafio feito pelo aluno e identificação válida do responsável.
 
-((*Fluxo Normal:*))
-1.	Este caso se inicia quando o responsável decide visualizar o desempenho do aluno no último desafio (R3). 
+=== Fluxo Normal:
+1.	Este caso se inicia quando o responsável decide visualizar o desempenho do aluno no último desafio (R3).
+ 
 2.	Sistema apresenta a pontuação em cada fase do desafio e o total.
+
 3.	Sistema permite que o responsável salve o relatório (D2).
 
 
-((*Regras:*))
+=== Regras:
 R1 – Acesso ao Feedback
 Sistema valida a identificação do responsável de acordo com uma senha pré-definida (D1).
 		
@@ -70,7 +77,7 @@ O Responsável só tem acesso ao feedback do aluno se entrar com sua identifica�
 R3 – Visualização de Feedback
 O Sistema só apresenta o feedback da útima jogada do último aluno que participou do desafio naquela máquina.
 
-((*Dicionário de Dados:*))
+=== Dicionário de Dados:
 D1. Identificação do Responsável
 Os desenvolvedores estipularam um modelo de senha para que professores e responsáveis acessem o “Modo Responsável”. Eles devem manter o sigilo para que terceiros não tenham acesso a esse módulo.
 
